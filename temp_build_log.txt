@@ -1,0 +1,5 @@
+src/components/layout/TopBar.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/panels/AlertsPanel.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/visualizations/ActivityChart.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/visualizations/NetworkGraph.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/lib/utils.ts(1,1): error TS6133: 'React' is declared but its value is never read.

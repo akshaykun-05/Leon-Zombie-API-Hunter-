@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-200 overflow-x-hidden;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #050a15;
+    background-image: 
+      radial-gradient(circle at center, rgba(10, 0, 0, 0.5) 0%, rgba(5, 10, 21, 0.95) 100%),
+      url('/intel-screenshot.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-blend-mode: overlay, normal;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-cyber-panel backdrop-blur-md border border-cyber-border rounded-xl shadow-panel;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.1);
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(0, 247, 255, 0.2);
+    border-radius: 4px;
+  }
+}
